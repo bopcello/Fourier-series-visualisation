@@ -1,6 +1,36 @@
+<div align="center">
+
 # 🌀 Fourier Series & Epicycles Interactive Laboratory
 
-> **An interactive, zero-dependency, browser-native laboratory for visualizing Fourier series decomposition, epicyclic phasor synthesis, frequency spectra, and harmonic analysis.**
+**An interactive, zero-dependency, browser-native laboratory for visualizing Fourier series decomposition, epicyclic phasor synthesis, frequency spectra, and harmonic analysis.**
+
+### 🚀 [**Launch Live Interactive Lab**](https://bopcello.github.io/Fourier-series-visualisation/)
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-4facfe?style=for-the-badge&logo=github)](https://bopcello.github.io/Fourier-series-visualisation/)
+[![Zero Dependencies](https://img.shields.io/badge/Dependencies-Zero-38ef7d?style=for-the-badge)](index.html)
+[![Tech Stack](https://img.shields.io/badge/Built%20With-HTML5%20Canvas%20%26%20Vanilla%20JS-8b7cf8?style=for-the-badge)](#%EF%B8%8F-technical-implementation-details)
+[![License: MIT](https://img.shields.io/badge/License-MIT-feb47b?style=for-the-badge)](#-license)
+
+</div>
+
+---
+
+<details>
+<summary><strong>📋 Table of Contents</strong></summary>
+
+- [📌 Overview](#-overview)
+- [⚡ Quick Start](#-quick-start)
+- [🎓 Academic Utility & Pedagogical Framework](#-academic-utility--pedagogical-framework)
+- [🔬 Advanced Academic Capabilities](#-advanced-academic-capabilities)
+- [🚀 Feature Matrix](#-feature-matrix)
+- [🛠️ Classroom Lesson Plans & Activities](#%EF%B8%8F-classroom-lesson-plans--activities)
+- [🎛️ Controls & Shortcuts](#%EF%B8%8F-controls--shortcuts)
+- [📂 Project Structure](#-project-structure)
+- [💻 Technical Implementation Details](#-technical-implementation-details)
+- [📖 Recommended Courses & Applications](#-recommended-courses--applications)
+- [📄 License](#-license)
+
+</details>
 
 ---
 
@@ -9,6 +39,21 @@
 The **Fourier Series & Epicycles Interactive Laboratory** is a comprehensive educational visualization platform designed to bridge abstract mathematical analysis with physical and geometric intuition. By rendering the Fourier decomposition as a cascade of rotating epicycles (complex phasors in $\mathbb{C}$ or $\mathbb{R}^2$), students and educators can visually trace how individual sinusoidal harmonics sum constructively and destructively to reconstruct complex waveforms.
 
 Built entirely with standard web technologies (HTML5 Canvas and Vanilla JavaScript), the laboratory runs instantly in any modern web browser without dependencies, package managers, server setups, or internet connectivity.
+
+---
+
+## ⚡ Quick Start
+
+### Option 1: Use Online (Recommended)
+Open the hosted application directly in your browser:
+👉 **[https://bopcello.github.io/Fourier-series-visualisation/](https://bopcello.github.io/Fourier-series-visualisation/)**
+
+### Option 2: Run Locally (100% Offline)
+```bash
+git clone https://github.com/bopcello/Fourier-series-visualisation.git
+cd Fourier-series-visualisation
+```
+Then simply open [`index.html`](index.html) in any modern browser — no build step or local server required.
 
 ---
 
@@ -155,7 +200,7 @@ Fourier-series-visualisation/
 
 ## 💻 Technical Implementation Details
 
-* **Single-File Architecture:** The entire application resides in [`index.html`](file:///d:/Experiments/fs%20vis/Fourier-series-visualisation/index.html), combining responsive layout styling, an optimized vector canvas pipeline, an expression tokenizer, and dynamic matrix/vector solvers.
+* **Single-File Architecture:** The entire application resides in [`index.html`](index.html), combining responsive layout styling, an optimized vector canvas pipeline, an expression tokenizer, and dynamic matrix/vector solvers.
 * **Rendering Loop:** Uses `requestAnimationFrame` with double-buffered canvas transformations, coordinate origin offsets, and an adaptive trace buffer (`maxWavePoints = 1200`).
 * **Frame-Synchronous State Flushing:** Modifying coefficients or waveform presets schedules an atomic buffer flush on the subsequent frame boundary, eliminating visual tearing and invalid interpolation artifacts.
 * **Numerical Quadrature Engine:** Custom equations and hand-drawn waveforms are computed using high-resolution Riemann/trapezoidal quadrature across 1,024 sample points per period to guarantee coefficient convergence.
